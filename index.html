@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0b08" />
+  <title>Tommy's · Fine Dining & Bar</title>
+  <meta name="description" content="Tommy's — modernes Fine Dining im Herzen der Stadt. Saisonale Küche, erlesene Weine und ein Ambiente, das in Erinnerung bleibt." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Page loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__mark">T</span>
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Custom cursor (desktop) -->
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <a href="#hero" class="brand" data-magnetic>
+      <span class="brand__mark">Tommy's</span>
+      <span class="brand__sub">Fine Dining</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="#about" class="nav__link">Philosophie</a>
+      <a href="#menu" class="nav__link">Menü</a>
+      <a href="#experience" class="nav__link">Erlebnis</a>
+      <a href="#gallery" class="nav__link">Galerie</a>
+      <a href="#contact" class="nav__link">Kontakt</a>
+    </nav>
+    <a href="#reserve" class="btn btn--ghost header__cta" data-magnetic>
+      <span>Reservieren</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__nav">
+      <a href="#about" class="mobile-menu__link">Philosophie</a>
+      <a href="#menu" class="mobile-menu__link">Menü</a>
+      <a href="#experience" class="mobile-menu__link">Erlebnis</a>
+      <a href="#gallery" class="mobile-menu__link">Galerie</a>
+      <a href="#contact" class="mobile-menu__link">Kontakt</a>
+      <a href="#reserve" class="btn btn--solid mobile-menu__cta"><span>Tisch reservieren</span></a>
+    </nav>
+    <p class="mobile-menu__meta">Mo–So · 17:00 – 24:00<br />+49 30 1234 5678</p>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" data-parallax="0.18">
+        <div class="hero__glow hero__glow--a"></div>
+        <div class="hero__glow hero__glow--b"></div>
+      </div>
+      <div class="hero__grain" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal" data-reveal>
+          <span class="line"></span> Seit 1998 · Mitten in der Stadt
+        </p>
+        <h1 class="hero__title">
+          <span class="hero__line"><span class="hero__word">Wo</span> <span class="hero__word">jeder</span> <span class="hero__word">Gang</span></span>
+          <span class="hero__line"><span class="hero__word hero__word--accent">zur</span> <span class="hero__word hero__word--accent">Geschichte</span> <span class="hero__word hero__word--accent">wird.</span></span>
+        </h1>
+        <p class="hero__lead reveal" data-reveal data-reveal-delay="0.2">
+          Saisonale Küche, erlesene Weine und ein Ambiente, das den Abend
+          zu einer Erinnerung macht. Willkommen bei Tommy's.
+        </p>
+        <div class="hero__actions reveal" data-reveal data-reveal-delay="0.35">
+          <a href="#reserve" class="btn btn--solid" data-magnetic><span>Tisch reservieren</span></a>
+          <a href="#menu" class="btn btn--text" data-magnetic><span>Menü ansehen</span><i class="arrow">→</i></a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" data-reveal data-reveal-delay="0.6">
+        <span>Scrollen</span>
+        <div class="hero__scroll-line"><i></i></div>
+      </div>
+
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Fine Dining</span><span>·</span><span>Saisonal</span><span>·</span><span>Sommelier-Weine</span><span>·</span><span>Handwerk</span><span>·</span>
+          <span>Fine Dining</span><span>·</span><span>Saisonal</span><span>·</span><span>Sommelier-Weine</span><span>·</span><span>Handwerk</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about__media" data-reveal>
+        <div class="about__media-inner" data-parallax="-0.08">
+          <div class="ph ph--about"><span class="ph__label">Tommy's Interieur</span></div>
+        </div>
+        <div class="about__badge" data-magnetic>
+          <span class="about__badge-num">25</span>
+          <span class="about__badge-txt">Jahre<br />Leidenschaft</span>
+        </div>
+      </div>
+      <div class="about__body">
+        <p class="section__eyebrow" data-reveal><span class="line"></span> Unsere Philosophie</p>
+        <h2 class="section__title" data-reveal>
+          Kompromisslose Qualität,<br />
+          <em>serviert mit Wärme.</em>
+        </h2>
+        <p class="about__text" data-reveal data-reveal-delay="0.1">
+          Bei Tommy's glauben wir, dass großartiges Essen mehr ist als ein Gericht.
+          Es ist das Knistern der offenen Flamme, der erste Schluck eines perfekt
+          gereiften Weins und das Gefühl, willkommen zu sein.
+        </p>
+        <ul class="about__list">
+          <li data-reveal data-reveal-delay="0.15"><span>01</span> Zutaten direkt von regionalen Höfen</li>
+          <li data-reveal data-reveal-delay="0.22"><span>02</span> Eine Karte, die der Saison folgt</li>
+          <li data-reveal data-reveal-delay="0.29"><span>03</span> Sommelier-kuratierte Weinbegleitung</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats section">
+      <div class="stats__item" data-reveal>
+        <span class="stats__num" data-count="25">0</span><span class="stats__plus">+</span>
+        <span class="stats__label">Jahre Erfahrung</span>
+      </div>
+      <div class="stats__item" data-reveal data-reveal-delay="0.1">
+        <span class="stats__num" data-count="48">0</span>
+        <span class="stats__label">Gerichte auf der Karte</span>
+      </div>
+      <div class="stats__item" data-reveal data-reveal-delay="0.2">
+        <span class="stats__num" data-count="320">0</span>
+        <span class="stats__label">Weine im Keller</span>
+      </div>
+      <div class="stats__item" data-reveal data-reveal-delay="0.3">
+        <span class="stats__num" data-count="15">0</span><span class="stats__plus">k+</span>
+        <span class="stats__label">Glückliche Gäste</span>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu section" id="menu">
+      <div class="menu__head">
+        <p class="section__eyebrow" data-reveal><span class="line"></span> Unsere Auswahl</p>
+        <h2 class="section__title" data-reveal>Signature Menü</h2>
+        <p class="menu__intro" data-reveal data-reveal-delay="0.1">
+          Eine Auswahl unserer beliebtesten Kreationen — jede Saison neu gedacht,
+          jeder Teller mit Sorgfalt komponiert.
+        </p>
+      </div>
+
+      <div class="menu__grid">
+        <article class="card" data-reveal data-tilt>
+          <div class="card__media"><div class="ph ph--1"></div><span class="card__tag">Vorspeise</span></div>
+          <div class="card__body">
+            <div class="card__row"><h3>Trüffel-Burrata</h3><span class="card__price">18€</span></div>
+            <p>Cremige Burrata, schwarzer Wintertrüffel, geröstete Haselnuss und Aceto Balsamico aus Modena.</p>
+          </div>
+        </article>
+        <article class="card" data-reveal data-reveal-delay="0.08" data-tilt>
+          <div class="card__media"><div class="ph ph--2"></div><span class="card__tag">Hauptgang</span></div>
+          <div class="card__body">
+            <div class="card__row"><h3>Dry-Aged Ribeye</h3><span class="card__price">42€</span></div>
+            <p>45 Tage gereift, über offener Flamme gegrillt, mit Markknochen-Jus und Trüffelpüree.</p>
+          </div>
+        </article>
+        <article class="card" data-reveal data-reveal-delay="0.16" data-tilt>
+          <div class="card__media"><div class="ph ph--3"></div><span class="card__tag">Fisch</span></div>
+          <div class="card__body">
+            <div class="card__row"><h3>Wildlachs Confit</h3><span class="card__price">36€</span></div>
+            <p>Sanft gegart in Olivenöl, Fenchel-Velouté, Zitrusgremolata und frische Kräuter.</p>
+          </div>
+        </article>
+        <article class="card" data-reveal data-tilt>
+          <div class="card__media"><div class="ph ph--4"></div><span class="card__tag">Vegetarisch</span></div>
+          <div class="card__body">
+            <div class="card__row"><h3>Wilder Pilz Risotto</h3><span class="card__price">26€</span></div>
+            <p>Carnaroli-Reis, Steinpilze, gereifter Parmesan und ein Hauch weißer Trüffel.</p>
+          </div>
+        </article>
+        <article class="card" data-reveal data-reveal-delay="0.08" data-tilt>
+          <div class="card__media"><div class="ph ph--5"></div><span class="card__tag">Dessert</span></div>
+          <div class="card__body">
+            <div class="card__row"><h3>Valrhona Soufflé</h3><span class="card__price">16€</span></div>
+            <p>Warmes Schokoladensoufflé, Vanilleeis aus Tahiti und gesalzenes Karamell.</p>
+          </div>
+        </article>
+        <article class="card" data-reveal data-reveal-delay="0.16" data-tilt>
+          <div class="card__media"><div class="ph ph--6"></div><span class="card__tag">Bar</span></div>
+          <div class="card__body">
+            <div class="card__row"><h3>Smoked Old Fashioned</h3><span class="card__price">14€</span></div>
+            <p>Bourbon, Bitters, Hickory-Rauch und ein Hauch Orangenzeste.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="menu__foot" data-reveal>
+        <a href="#reserve" class="btn btn--solid" data-magnetic><span>Vollständige Karte erleben</span></a>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE (parallax band) -->
+    <section class="experience" id="experience">
+      <div class="experience__bg" data-parallax="0.22"></div>
+      <div class="experience__overlay"></div>
+      <div class="experience__content">
+        <p class="section__eyebrow section__eyebrow--light" data-reveal><span class="line"></span> Das Erlebnis</p>
+        <h2 class="experience__title" data-reveal>
+          Ein Abend, der<br /><em>alle Sinne</em> berührt.
+        </h2>
+        <p class="experience__text" data-reveal data-reveal-delay="0.1">
+          Gedämpftes Licht, leise Musik und ein Service, der jeden Wunsch
+          vorausahnt. Tommy's ist kein Restaurant — es ist ein Gefühl.
+        </p>
+        <a href="#reserve" class="btn btn--solid" data-magnetic data-reveal data-reveal-delay="0.2"><span>Platz sichern</span></a>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery">
+      <div class="menu__head">
+        <p class="section__eyebrow" data-reveal><span class="line"></span> Eindrücke</p>
+        <h2 class="section__title" data-reveal>Galerie</h2>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--tall" data-reveal data-tilt><div class="ph ph--g1"></div></div>
+        <div class="gallery__item" data-reveal data-reveal-delay="0.08" data-tilt><div class="ph ph--g2"></div></div>
+        <div class="gallery__item" data-reveal data-reveal-delay="0.16" data-tilt><div class="ph ph--g3"></div></div>
+        <div class="gallery__item gallery__item--wide" data-reveal data-reveal-delay="0.1" data-tilt><div class="ph ph--g4"></div></div>
+        <div class="gallery__item" data-reveal data-reveal-delay="0.18" data-tilt><div class="ph ph--g5"></div></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="quote section">
+      <div class="quote__inner" data-reveal>
+        <span class="quote__mark">“</span>
+        <p class="quote__text">
+          Jeder Besuch fühlt sich an wie eine kleine Reise. Tommy's hat die
+          seltene Gabe, Perfektion mit echter Herzlichkeit zu verbinden.
+        </p>
+        <p class="quote__author">— Restaurant Guide, <span>Auszeichnung 2024</span></p>
+      </div>
+    </section>
+
+    <!-- RESERVE -->
+    <section class="reserve section" id="reserve">
+      <div class="reserve__panel" data-reveal>
+        <div class="reserve__intro">
+          <p class="section__eyebrow" data-reveal><span class="line"></span> Reservierung</p>
+          <h2 class="section__title" data-reveal>Sichern Sie<br /><em>Ihren Tisch.</em></h2>
+          <p class="reserve__text" data-reveal data-reveal-delay="0.1">
+            Wir freuen uns, Sie bei Tommy's begrüßen zu dürfen. Hinterlassen Sie
+            Ihre Details — wir bestätigen umgehend.
+          </p>
+          <ul class="reserve__info">
+            <li><strong>Öffnungszeiten</strong><span>Mo–So · 17:00 – 24:00</span></li>
+            <li><strong>Telefon</strong><span>+49 30 1234 5678</span></li>
+            <li><strong>Adresse</strong><span>Lindenallee 14 · 10117 Berlin</span></li>
+          </ul>
+        </div>
+        <form class="reserve__form" id="reserveForm" novalidate>
+          <div class="field">
+            <input type="text" id="rName" name="name" required placeholder=" " />
+            <label for="rName">Name</label>
+          </div>
+          <div class="field">
+            <input type="email" id="rEmail" name="email" required placeholder=" " />
+            <label for="rEmail">E-Mail</label>
+          </div>
+          <div class="field field--half">
+            <input type="date" id="rDate" name="date" required placeholder=" " />
+            <label for="rDate" class="label--static">Datum</label>
+          </div>
+          <div class="field field--half">
+            <select id="rGuests" name="guests" required>
+              <option value="2">2 Personen</option>
+              <option value="3">3 Personen</option>
+              <option value="4">4 Personen</option>
+              <option value="5">5 Personen</option>
+              <option value="6">6+ Personen</option>
+            </select>
+            <label for="rGuests" class="label--static">Gäste</label>
+          </div>
+          <div class="field">
+            <textarea id="rNote" name="note" rows="2" placeholder=" "></textarea>
+            <label for="rNote">Anmerkungen (optional)</label>
+          </div>
+          <button type="submit" class="btn btn--solid btn--block" data-magnetic><span>Reservierung anfragen</span></button>
+          <p class="reserve__success" id="reserveSuccess" hidden>Vielen Dank! Wir bestätigen Ihre Reservierung in Kürze.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <span class="brand__mark brand__mark--lg">Tommy's</span>
+        <p>Fine Dining & Bar.<br />Mitten in Berlin, seit 1998.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Besuch</h4>
+        <p>Lindenallee 14<br />10117 Berlin</p>
+      </div>
+      <div class="footer__col">
+        <h4>Kontakt</h4>
+        <p>+49 30 1234 5678<br />hallo@tommys.de</p>
+      </div>
+      <div class="footer__col">
+        <h4>Folgen</h4>
+        <p><a href="#" data-magnetic>Instagram</a><br /><a href="#" data-magnetic>Facebook</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Tommy's. Alle Rechte vorbehalten.</span>
+      <span>Mit Leidenschaft gemacht.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
